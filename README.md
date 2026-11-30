@@ -4,6 +4,12 @@
 
 <a href="https://kalmossa.github.io"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=34D399&center=true&vCenter=true&width=760&height=48&lines=D%C3%A9veloppeur%20Full-Stack%20%26%20Data%20%2F%20IA;Cr%C3%A9ateur%20de%20RoundZero%20%C2%B7%20pr%C3%A9dictions%20MMA%20par%20IA;Dipl%C3%B4m%C3%A9%20du%20Bachelier%20en%20Informatique%2C%20avec%20mention;Ouvert%20aux%20CDI%20et%20aux%20missions%20freelance" alt="Développeur Full-Stack et Data/IA, créateur de RoundZero, diplômé avec mention, ouvert aux CDI et missions freelance"></a>
 
+### 🌐 Mon portfolio : [kalmossa.github.io](https://kalmossa.github.io)
+
+<sub>Projets en détail, parcours complet et CV à télécharger</sub>
+
+<br>
+
 <a href="https://kalmossa.github.io"><img src="https://img.shields.io/badge/Portfolio-kalmossa.github.io-34D399?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/elias-lallouet-7759a12b1/"><img src="https://img.shields.io/badge/LinkedIn-Elias%20Lallouet-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDEgMSAwLTQuMTI1IDIuMDYyIDIuMDYyIDAgMCAxIDAgNC4xMjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg==" alt="LinkedIn"></a>
 <a href="mailto:eliaslallouet59@gmail.com"><img src="https://img.shields.io/badge/Email-eliaslallouet59%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
@@ -12,10 +18,11 @@
 
 ## 👋 À propos
 
-- 🎓 **Diplômé** du Bachelier en Informatique de Gestion / Développement d'Applications, **avec mention** (2026)
+- 🎓 **Diplômé** du Bachelier en Informatique de Gestion / Développement d'Applications (**Bac+3**), **avec mention** (2026)
 - 🚀 **Créateur de [RoundZero](https://roundzerofight.com)** : une plateforme de prédiction de combats de MMA que j'ai conçue, développée et mise en ligne seul, de la donnée au paiement
 - 🤖 **Stage IA chez Elavi** (Bruxelles) : conception d'agents IA et travail avec des modèles de langage (LLM)
-- 💼 **Disponible** pour un **CDI** ou des **missions freelance** · Lille, Belgique (Tournai, Mons) ou télétravail
+- 💼 **Disponible** pour un **CDI** ou des **missions freelance** · région lilloise, Belgique ou télétravail
+- 🌐 **Portfolio** : [kalmossa.github.io](https://kalmossa.github.io)
 - 📫 **Me contacter** : [eliaslallouet59@gmail.com](mailto:eliaslallouet59@gmail.com)
 
 ## 🛠️ Technologies
@@ -29,9 +36,7 @@
       <a href="https://developer.mozilla.org/fr/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" width="44" height="44" alt="JavaScript" title="JavaScript"></a>
       <a href="https://developer.mozilla.org/fr/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" width="44" height="44" alt="HTML5" title="HTML5"></a>
       <a href="https://developer.mozilla.org/fr/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" width="44" height="44" alt="CSS3" title="CSS3"></a>
-      <a href="https://dev.java"><img src="https://skillicons.dev/icons?i=java" width="44" height="44" alt="Java" title="Java"></a>
-      <a href="https://www.php.net"><img src="https://skillicons.dev/icons?i=php" width="44" height="44" alt="PHP" title="PHP"></a>
-    </td>
+      <a href="https://dev.java"><img src="https://skillicons.dev/icons?i=java" width="44" height="44" alt="Java" title="Java"></a>    </td>
   </tr>
   <tr>
     <td align="right"><b>Web &amp; API</b></td>
