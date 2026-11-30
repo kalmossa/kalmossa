@@ -20,47 +20,75 @@
 
 - 🎓 **Diplômé** du Bachelier en Informatique de Gestion / Développement d'Applications (**Bac+3**), **avec mention** (2026)
 - 🐍 **Python est mon langage principal**, surtout pour la data, le machine learning et les API
-- 🥊 **Créateur de [RoundZero](https://roundzerofight.com)** : une plateforme qui couvre tout le MMA mondial (événements, fiches combattants, classements, jeux), dont le cœur est la **prédiction du résultat des combats** par un modèle de machine learning que j'ai écrit de zéro, conçue et mise en ligne seul
+- 🥊 **Créateur de [RoundZero](https://roundzerofight.com)** : une plateforme qui couvre tout le MMA mondial (événements, fiches combattants, classements, jeux), dont le cœur est la **prédiction du résultat des combats** par un modèle de machine learning que j'ai développé de zéro
 - 🤖 **Stage chez Elavi** (Bruxelles) : conception d'agents IA et travail avec des modèles de langage
 - 💼 **Disponible** pour un **CDI**, un **CDD** ou des **missions freelance** · agglomération lilloise, Belgique (Bruxelles, Mons, Tournai) ou télétravail
 - 📫 **Me contacter** : [eliaslallouet59@gmail.com](mailto:eliaslallouet59@gmail.com)
 
 ## 🛠️ Technologies
 
-<div align="center">
-
-<a href="https://www.python.org"><img src="https://skillicons.dev/icons?i=python" width="44" height="44" alt="Python" title="Python"></a>
-<a href="https://numpy.org"><img src="icons/numpy.svg" width="44" height="44" alt="NumPy" title="NumPy"></a>
-<a href="https://pandas.pydata.org"><img src="icons/pandas.svg" width="44" height="44" alt="Pandas" title="Pandas"></a>
-<a href="https://jupyter.org"><img src="icons/jupyter.svg" width="44" height="44" alt="Jupyter" title="Jupyter"></a>
-<a href="https://scikit-learn.org"><img src="https://skillicons.dev/icons?i=sklearn" width="44" height="44" alt="scikit-learn" title="scikit-learn"></a>
-<a href="https://www.tensorflow.org"><img src="https://skillicons.dev/icons?i=tensorflow" width="44" height="44" alt="TensorFlow" title="TensorFlow"></a>
-<a href="https://pytorch.org"><img src="https://skillicons.dev/icons?i=pytorch" width="44" height="44" alt="PyTorch" title="PyTorch"></a>
-<a href="https://flask.palletsprojects.com"><img src="https://skillicons.dev/icons?i=flask" width="44" height="44" alt="Flask" title="Flask"></a>
-<a href="https://fastapi.tiangolo.com"><img src="https://skillicons.dev/icons?i=fastapi" width="44" height="44" alt="FastAPI" title="FastAPI"></a>
-<a href="https://docs.pytest.org"><img src="icons/pytest.svg" width="44" height="44" alt="pytest" title="pytest"></a>
-<a href="https://www.postgresql.org"><img src="https://skillicons.dev/icons?i=postgres" width="44" height="44" alt="PostgreSQL" title="PostgreSQL"></a>
-<a href="https://www.sqlalchemy.org"><img src="icons/sqlalchemy.svg" width="44" height="44" alt="SQLAlchemy" title="SQLAlchemy"></a>
-<a href="https://supabase.com"><img src="https://skillicons.dev/icons?i=supabase" width="44" height="44" alt="Supabase" title="Supabase"></a>
-<a href="https://www.mongodb.com"><img src="https://skillicons.dev/icons?i=mongodb" width="44" height="44" alt="MongoDB" title="MongoDB"></a>
+<details open>
+<summary><b>Voir le détail par catégorie</b></summary>
 <br>
-<a href="https://developer.mozilla.org/fr/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" width="44" height="44" alt="JavaScript" title="JavaScript"></a>
-<a href="https://www.typescriptlang.org"><img src="https://skillicons.dev/icons?i=ts" width="44" height="44" alt="TypeScript" title="TypeScript"></a>
-<a href="https://developer.mozilla.org/fr/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" width="44" height="44" alt="HTML5" title="HTML5"></a>
-<a href="https://developer.mozilla.org/fr/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" width="44" height="44" alt="CSS3" title="CSS3"></a>
-<a href="https://vuejs.org"><img src="https://skillicons.dev/icons?i=vue" width="44" height="44" alt="Vue.js" title="Vue.js"></a>
-<a href="https://vite.dev"><img src="https://skillicons.dev/icons?i=vite" width="44" height="44" alt="Vite" title="Vite"></a>
-<a href="https://nodejs.org"><img src="https://skillicons.dev/icons?i=nodejs" width="44" height="44" alt="Node.js" title="Node.js"></a>
-<a href="https://expressjs.com"><img src="https://skillicons.dev/icons?i=express" width="44" height="44" alt="Express" title="Express"></a>
-<a href="https://dev.java"><img src="https://skillicons.dev/icons?i=java" width="44" height="44" alt="Java" title="Java"></a>
-<a href="https://www.docker.com"><img src="https://skillicons.dev/icons?i=docker" width="44" height="44" alt="Docker" title="Docker"></a>
-<a href="https://www.kernel.org"><img src="https://skillicons.dev/icons?i=linux" width="44" height="44" alt="Linux" title="Linux"></a>
-<a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions" width="44" height="44" alt="GitHub Actions" title="GitHub Actions"></a>
-<a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git" width="44" height="44" alt="Git" title="Git"></a>
-<a href="https://github.com"><img src="https://skillicons.dev/icons?i=github" width="44" height="44" alt="GitHub" title="GitHub"></a>
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <p><b>Langages</b></p>
+      <p>
+        <a href="https://www.python.org"><img src="https://skillicons.dev/icons?i=python" width="44" height="44" alt="Python" title="Python"></a>
+        <a href="https://developer.mozilla.org/fr/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" width="44" height="44" alt="JavaScript" title="JavaScript"></a>
+        <a href="https://www.typescriptlang.org"><img src="https://skillicons.dev/icons?i=ts" width="44" height="44" alt="TypeScript" title="TypeScript"></a>
+        <a href="https://developer.mozilla.org/fr/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" width="44" height="44" alt="HTML5" title="HTML5"></a>
+        <a href="https://developer.mozilla.org/fr/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" width="44" height="44" alt="CSS3" title="CSS3"></a>
+        <a href="https://dev.java"><img src="https://skillicons.dev/icons?i=java" width="44" height="44" alt="Java" title="Java"></a>
+      </p>
+      <p><b>Frameworks web</b></p>
+      <p>
+        <a href="https://flask.palletsprojects.com"><img src="https://skillicons.dev/icons?i=flask" width="44" height="44" alt="Flask" title="Flask"></a>
+        <a href="https://fastapi.tiangolo.com"><img src="https://skillicons.dev/icons?i=fastapi" width="44" height="44" alt="FastAPI" title="FastAPI"></a>
+        <a href="https://nodejs.org"><img src="https://skillicons.dev/icons?i=nodejs" width="44" height="44" alt="Node.js" title="Node.js"></a>
+        <a href="https://expressjs.com"><img src="https://skillicons.dev/icons?i=express" width="44" height="44" alt="Express" title="Express"></a>
+        <a href="https://vuejs.org"><img src="https://skillicons.dev/icons?i=vue" width="44" height="44" alt="Vue.js" title="Vue.js"></a>
+        <a href="https://vite.dev"><img src="https://skillicons.dev/icons?i=vite" width="44" height="44" alt="Vite" title="Vite"></a>
+      </p>
+      <p><b>Data &amp; IA</b></p>
+      <p>
+        <a href="https://numpy.org"><img src="icons/numpy.svg" width="44" height="44" alt="NumPy" title="NumPy"></a>
+        <a href="https://pandas.pydata.org"><img src="icons/pandas.svg" width="44" height="44" alt="Pandas" title="Pandas"></a>
+        <a href="https://scikit-learn.org"><img src="https://skillicons.dev/icons?i=sklearn" width="44" height="44" alt="scikit-learn" title="scikit-learn"></a>
+        <a href="https://www.tensorflow.org"><img src="https://skillicons.dev/icons?i=tensorflow" width="44" height="44" alt="TensorFlow" title="TensorFlow"></a>
+        <a href="https://pytorch.org"><img src="https://skillicons.dev/icons?i=pytorch" width="44" height="44" alt="PyTorch" title="PyTorch"></a>
+        <a href="https://jupyter.org"><img src="icons/jupyter.svg" width="44" height="44" alt="Jupyter" title="Jupyter"></a>
+      </p>
+    </td>
+    <td valign="top" width="50%">
+      <p><b>Bases de données</b></p>
+      <p>
+        <a href="https://www.postgresql.org"><img src="https://skillicons.dev/icons?i=postgres" width="44" height="44" alt="PostgreSQL" title="PostgreSQL"></a>
+        <a href="https://www.sqlalchemy.org"><img src="icons/sqlalchemy.svg" width="44" height="44" alt="SQLAlchemy" title="SQLAlchemy"></a>
+        <a href="https://supabase.com"><img src="https://skillicons.dev/icons?i=supabase" width="44" height="44" alt="Supabase" title="Supabase"></a>
+        <a href="https://www.mongodb.com"><img src="https://skillicons.dev/icons?i=mongodb" width="44" height="44" alt="MongoDB" title="MongoDB"></a>
+      </p>
+      <p><b>Outils &amp; plateformes</b></p>
+      <p>
+        <a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git" width="44" height="44" alt="Git" title="Git"></a>
+        <a href="https://github.com"><img src="https://skillicons.dev/icons?i=github" width="44" height="44" alt="GitHub" title="GitHub"></a>
+        <a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions" width="44" height="44" alt="GitHub Actions" title="GitHub Actions"></a>
+        <a href="https://www.docker.com"><img src="https://skillicons.dev/icons?i=docker" width="44" height="44" alt="Docker" title="Docker"></a>
+        <a href="https://www.kernel.org"><img src="https://skillicons.dev/icons?i=linux" width="44" height="44" alt="Linux" title="Linux"></a>
+        <a href="https://docs.pytest.org"><img src="icons/pytest.svg" width="44" height="44" alt="pytest" title="pytest"></a>
+      </p>
+    </td>
+  </tr>
+</table>
+</details>
 
-<sub>🐍 Python en tête · un clic sur une icône ouvre le site officiel de la technologie</sub>
+<sub>Un clic sur une icône ouvre le site officiel de la technologie.</sub>
 
+## 📈 Activité
+
+<div align="center">
+<img src="profile-3d-contrib/profile-night-green.svg" width="100%" alt="Calendrier de contributions GitHub en 3D">
 </div>
 
 ## 🚀 Projets phares
