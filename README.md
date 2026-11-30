@@ -21,7 +21,7 @@
 - 🎓 **Diplômé** du Bachelier en Informatique de Gestion / Développement d'Applications (**Bac+3**), **avec mention** (2026)
 - 🐍 **Python est mon langage principal**, surtout pour la data, le machine learning et les API
 - 🥊 **Créateur de [RoundZero](https://roundzerofight.com)** : une plateforme qui couvre tout le MMA mondial (événements, fiches combattants, classements, jeux), dont le cœur est la **prédiction du résultat des combats** par un modèle de machine learning que j'ai développé de zéro
-- 🤖 **Stage chez Elavi** (Bruxelles) : conception d'agents IA et travail avec des modèles de langage
+- 🤖 **Stage chez Elavi** (Bruxelles) : amélioration des agents IA qui répondent aux clients sur les sites de l'entreprise
 - 💼 **Disponible** pour un **CDI**, un **CDD** ou des **missions freelance** · agglomération lilloise, Belgique (Bruxelles, Mons, Tournai) ou télétravail
 - 📫 **Me contacter** : [eliaslallouet59@gmail.com](mailto:eliaslallouet59@gmail.com)
 
@@ -76,6 +76,7 @@
         <a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions" width="44" height="44" alt="GitHub Actions" title="GitHub Actions"></a>
         <a href="https://www.docker.com"><img src="https://skillicons.dev/icons?i=docker" width="44" height="44" alt="Docker" title="Docker"></a>
         <a href="https://www.kernel.org"><img src="https://skillicons.dev/icons?i=linux" width="44" height="44" alt="Linux" title="Linux"></a>
+        <a href="https://aws.amazon.com"><img src="https://skillicons.dev/icons?i=aws" width="44" height="44" alt="AWS" title="AWS"></a>
         <a href="https://docs.pytest.org"><img src="icons/pytest.svg" width="44" height="44" alt="pytest" title="pytest"></a>
       </p>
     </td>
