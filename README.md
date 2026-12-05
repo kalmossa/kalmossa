@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://kalmossa.github.io"><img src="https://capsule-render.vercel.app/api?type=waving&height=230&section=header&color=0:0b0f17,55:0f3d2e,100:34d399&text=Elias%20Lallouet&fontColor=ffffff&fontSize=62&fontAlignY=36&desc=D%C3%A9veloppeur%20Full-Stack%20%C2%B7%20Python%20%C2%B7%20Data%20et%20IA&descSize=20&descAlignY=58&descColor=d1fae5&animation=fadeIn" width="100%" alt="Elias Lallouet, développeur Full-Stack, Python, Data et IA"></a>
+<a href="https://kalmossa.github.io"><img src="https://capsule-render.vercel.app/api?type=waving&height=230&section=header&color=0:0b0f17,55:0f3d2e,100:34d399&text=Elias%20Lallouet&fontColor=ffffff&fontSize=62&fontAlignY=36&desc=D%C3%A9veloppeur%20Full-Stack%20%C2%B7%20Python%20%C2%B7%20Data%20et%20IA&descSize=20&descAlignY=58&descColor=d1fae5&animation=fadeIn" width="100%" alt="Elias Lallouet, développeur Full-Stack, Data et IA"></a>
 
 <a href="https://kalmossa.github.io"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=34D399&center=true&vCenter=true&width=760&height=48&lines=D%C3%A9veloppeur%20Full-Stack%20%C2%B7%20Python%20%C2%B7%20Data%20%26%20IA;Cr%C3%A9ateur%20de%20RoundZero%20%C2%B7%20pr%C3%A9diction%20de%20combats%20MMA;Dipl%C3%B4m%C3%A9%20Bac%2B3%20en%20Informatique%2C%20avec%20mention;Ouvert%20aux%20CDI%2C%20CDD%20et%20missions%20freelance" alt="Développeur Full-Stack, Python, Data et IA, créateur de RoundZero, diplômé Bac+3 avec mention, ouvert aux CDI, CDD et missions freelance"></a>
 
