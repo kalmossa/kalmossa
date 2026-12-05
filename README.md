@@ -46,10 +46,12 @@
       <p>
         <a href="https://flask.palletsprojects.com"><img src="https://skillicons.dev/icons?i=flask" width="44" height="44" alt="Flask" title="Flask"></a>
         <a href="https://fastapi.tiangolo.com"><img src="https://skillicons.dev/icons?i=fastapi" width="44" height="44" alt="FastAPI" title="FastAPI"></a>
+        <a href="https://www.djangoproject.com"><img src="https://skillicons.dev/icons?i=django" width="44" height="44" alt="Django" title="Django"></a>
         <a href="https://nodejs.org"><img src="https://skillicons.dev/icons?i=nodejs" width="44" height="44" alt="Node.js" title="Node.js"></a>
         <a href="https://expressjs.com"><img src="https://skillicons.dev/icons?i=express" width="44" height="44" alt="Express" title="Express"></a>
         <a href="https://vuejs.org"><img src="https://skillicons.dev/icons?i=vue" width="44" height="44" alt="Vue.js" title="Vue.js"></a>
         <a href="https://vite.dev"><img src="https://skillicons.dev/icons?i=vite" width="44" height="44" alt="Vite" title="Vite"></a>
+        <a href="https://tailwindcss.com"><img src="https://skillicons.dev/icons?i=tailwind" width="44" height="44" alt="Tailwind CSS" title="Tailwind CSS"></a>
       </p>
       <p><b>Data &amp; IA</b></p>
       <p>
@@ -59,6 +61,7 @@
         <a href="https://www.tensorflow.org"><img src="https://skillicons.dev/icons?i=tensorflow" width="44" height="44" alt="TensorFlow" title="TensorFlow"></a>
         <a href="https://pytorch.org"><img src="https://skillicons.dev/icons?i=pytorch" width="44" height="44" alt="PyTorch" title="PyTorch"></a>
         <a href="https://jupyter.org"><img src="icons/jupyter.svg" width="44" height="44" alt="Jupyter" title="Jupyter"></a>
+        <a href="https://www.microsoft.com/power-platform/products/power-bi"><img src="icons/powerbi.svg" width="44" height="44" alt="Power BI" title="Power BI"></a>
       </p>
     </td>
     <td valign="top" width="50%">
@@ -78,6 +81,8 @@
         <a href="https://www.kernel.org"><img src="https://skillicons.dev/icons?i=linux" width="44" height="44" alt="Linux" title="Linux"></a>
         <a href="https://aws.amazon.com"><img src="https://skillicons.dev/icons?i=aws" width="44" height="44" alt="AWS" title="AWS"></a>
         <a href="https://docs.pytest.org"><img src="icons/pytest.svg" width="44" height="44" alt="pytest" title="pytest"></a>
+        <a href="https://www.selenium.dev"><img src="https://skillicons.dev/icons?i=selenium" width="44" height="44" alt="Selenium" title="Selenium"></a>
+        <a href="https://playwright.dev"><img src="icons/playwright.svg" width="44" height="44" alt="Playwright" title="Playwright"></a>
       </p>
     </td>
   </tr>
