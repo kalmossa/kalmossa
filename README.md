@@ -91,12 +91,6 @@
 
 <sub>Un clic sur une icône ouvre le site officiel de la technologie.</sub>
 
-## 📈 Activité
-
-<div align="center">
-<img src="profile-3d-contrib/profile-night-green.svg" width="100%" alt="Calendrier de contributions GitHub en 3D">
-</div>
-
 ## 🚀 Projets phares
 
 <table>
